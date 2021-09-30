@@ -2,7 +2,7 @@ This page describes the workflow used for `singularity-eos` and related packages
 
 ## CI
 
-- We will have a mirror on `re-git`, which mirrors only the `main` branch.
+- We will have a mirror on `re-git`, which mirrors only protected branches. This will only be the `main` branch.
 - Only LANL-employees have merge power for branches on github.
 - The mirror enables us to perform tests on `main` on GPUs and other hardware.
 - By default, CI will be triggered on merge into `main` but not merge requests.
